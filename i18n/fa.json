@@ -2,6 +2,7 @@
 	"@metadata": {
 		"authors": [
 			"Jeeputer",
+			"LProfo",
 			"Mjbmr",
 			"Mohammad ebz"
 		]
@@ -9,5 +10,6 @@
 	"user-profile-sports-sport": "ورزش",
 	"sportsteams-prev": "قبلی",
 	"sportsteams-network-complete-list": "فهرست کامل",
+	"sportsteams-network-main-page": "صفحهٔ اصلی",
 	"sportsteams-team-manager-edit": "ویرایش"
 }
