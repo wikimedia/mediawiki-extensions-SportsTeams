@@ -1,7 +1,8 @@
 {
 	"@metadata": {
 		"authors": [
-			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ"
+			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ",
+			"Srf123"
 		]
 	},
 	"user-profile-sports-sport": "ಕ್ರೀಡೆ",
@@ -16,5 +17,6 @@
 	"sportsteams-network-network-fans": "$1 ಅಭಿಮಾನಿಗಳು",
 	"sportsteams-top-network-sports": "ಕ್ರೀಡೆಗಳು",
 	"sportsteams-top-network-teams": "ತಂಡಗಳು",
-	"sportsteams-logo-go-back": "ಹಿಂದೆ ಹೋಗಿ"
+	"sportsteams-logo-go-back": "ಹಿಂದೆ ಹೋಗಿ",
+	"sportsteams-profile-button-cancel": "ಮರೆಮಾಡಿ"
 }
